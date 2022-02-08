@@ -7,12 +7,12 @@ Additionally, it is a storage repository and can act as a functional archive and
 
 # Pages
 ## Setup
-The instructions for getting everything set up can be found on the [Setup](https://github.com/utsw-bicf/auto-docker/wiki/Setup) page.
+The instructions for getting everything set up can be found on the [Setup](https://github.com/JennyZouUTSW/auto-docker/wiki/Setup) page.
 
 ## General Use
-Instructions for how to use the system can be found on the [Using Auto-Docker](https://github.com/utsw-bicf/auto-docker/wiki/Using-Auto-Docker) page.
+Instructions for how to use the system can be found on the [Using Auto-Docker](https://github.com/JennyZouUTSW/auto-docker/wiki/Using-Auto-Docker) page.
 
 ## Updating your repository
-Instructions for how to update your instance [Updating your Auto-Docker Instance](https://github.com/utsw-bicf/auto-docker/wiki/Updating-your-auto-docker-instance) page.
+Instructions for how to update your instance [Updating your Auto-Docker Instance](https://github.com/JennyZouUTSW/auto-docker/wiki/Updating-your-auto-docker-instance) page.
 
-There might be some manual updates needed to please visit  [Changes and user-specific changes](https://github.com/utsw-bicf/auto-docker/wiki/Changes-and-user-specific-changes) page.
+There might be some manual updates needed to please visit  [Changes and user-specific changes](https://github.com/JennyZouUTSW/auto-docker/wiki/Changes-and-user-specific-changes) page.

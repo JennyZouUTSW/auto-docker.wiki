@@ -29,7 +29,7 @@ You may notice changes that affect how items in `content` are processed.
 If so, you should edit and stage `content` files as needed.
 When there are no longer any unstaged changes, then do `git commit`.
 
-There might be some manual updates needed to please visit  [Changes and user-specific changes](https://github.com/utsw-bicf/auto-docker/wiki/Changes-and-user-specific-changes) page.
+There might be some manual updates needed to please visit  [Changes and user-specific changes](https://github.com/JennyZouUTSW/auto-docker/wiki/Changes-and-user-specific-changes) page.
 
 If updating `main` via a pull request, proceed to push the commit to GitHub and open a pull request.
 
